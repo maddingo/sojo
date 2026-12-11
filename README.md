@@ -1,3 +1,5 @@
+**This repo is archived. If you want to use or extend the library, take contact and I might reactivate the repo.***
+
 SOJO - Simple Old Java Objects
 ==============================
 [![Build status](https://github.com/maddingo/sojo/actions/workflows/maven.yml/badge.svg)](https://github.com/maddingo/sojo/actions)
